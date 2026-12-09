@@ -1,77 +1,47 @@
-<div align="center">
-  <h1>Olá, eu sou o Mateus Henrique 🫡</h1>
-  <p><strong>Desenvolvedor Full Stack em Formação | Ciência da Computação (UFRR)</strong></p>
+<h1 align="center">Mateus Henrique</h1>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Desenvolvedor+Full+Stack;Entusiasta+em+Machine+Learning;Interesses+em+Web,+Redes+e+Arquitetura" alt="Typing SVG" />
+<p align="center">
+  <strong>Dev Full Stack em formação</strong> que aprende construindo — e gosta de entender como tudo funciona por baixo 🧪
+</p>
 
----
+<p align="center">
+  <a href="mailto:mateus.henrique020804@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://www.linkedin.com/in/mateus-henrique-449a0a296/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://api.whatsapp.com/send?phone=5595984393908&text=Ol%C3%A1%20Mateus!%20Vi%20seu%20perfil%20no%20GitHub."><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="https://mateushenrique2025.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfólio-111111?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
+</p>
 
-### 👨‍💻 Sobre mim
+## 👨‍💻 Sobre mim
 
-Sou estudante de Ciência da Computação na **UFRR** e entusiasta de tecnologia. Atualmente, estou focado em me tornar um desenvolvedor Full Stack completo, construindo bases sólidas em lógica, estruturas de dados e desenvolvimento web moderno.
+- 🎓 Estudante de Ciência da Computação na **UFRR**
+- 🚀 Me formando como dev Full Stack pelo **ITEAM**
+- 🔍 Curto Arquitetura de Computadores, Redes, Desenvolvimento Web e IA
+- 🐍 Programo em Python, Java, C, JavaScript e TypeScript
+- ⚛️ No front, vou de React, HTML e CSS
+- 🛠️ No dia a dia: Git, GitHub, VS Code, Windows e Claude
+- 💡 Sempre resolvendo problemas e buscando soluções
 
-- 🎓 Graduando em Ciência da Computação na **UFRR**.
-- 🚀 Focado em Desenvolvimento Full Stack pelo **ITEAM**.
-- 🔍 Interesses: Arquitetura de Computadores, Redes de Computadores, Desenvolvimento Web e IA
-- 💡 Resolvendo problemas e Buscando soluções.
+## 🚀 Projetos em destaque
 
----
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h4>📚 <a href="https://github.com/MateusHenrique2025/python-fullstack-MateusHenrique">Sistema de Cadastro</a></h4>
+      <p><sub>Cadastro de alunos em Python com persistência em JSON, tipagem estrita e design patterns</sub></p>
+      <a href="https://github.com/MateusHenrique2025/python-fullstack-MateusHenrique"><img src="https://img.shields.io/github/stars/MateusHenrique2025/python-fullstack-MateusHenrique?style=social" alt="Stars"></a>
+    </td>
+    <td align="center" width="50%">
+      <h4>📄 <a href="https://mateushenrique2025.github.io/portfolio/">Portfólio Pessoal</a></h4>
+      <p><sub>Meus projetos, currículo e contatos em um site feito com React</sub></p>
+      <a href="https://github.com/MateusHenrique2025/portfolio"><img src="https://img.shields.io/github/stars/MateusHenrique2025/portfolio?style=social" alt="Stars"></a>
+    </td>
+  </tr>
+</table>
 
-### 🛠️ Tecnologias e Ferramentas
+## 📊 Linguagens
 
-<div align="center">
-  <p><strong>Linguagens & Frameworks</strong></p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,react,html,css" /><br><br>
-  
-  <p><strong>Ferramentas & Ambientes</strong></p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,claude" />
-</div>
-
----
-
-### 🚀 Projetos em Destaque
-
-*(💡 Dica: Substitua os links e descrições abaixo pelos seus reais projetos do GitHub!)*
-
-| Projeto | Descrição | Tecnologias |
-| :--- | :--- | :--- |
-| **[Sistema de Cadastro](https://github.com/MateusHenrique2025/python-fullstack-MateusHenrique)** | Sistema completo de cadastro de alunos com persistência de dados em JSON, tipagem estrita e design patterns. | `Python` |
-| **[Projeto Registry](link_do_projeto)** | Implementação do padrão de projeto Registry para substituição de condicionais complexas, focado em Clean Code. | `Python`, `POO` |
-| **[Calculadora Web](link_do_projeto)** | Aplicação web interativa para cálculos matemáticos com interface responsiva. | `HTML`, `CSS`, `JavaScript` |
-| **[Portfólio Pessoal](https://mateushenrique2025.github.io/portfolio/)** | Meu site pessoal apresentando meus projetos, currículo e formas de contato. | `React`, `HTML`, `CSS` |
-
----
-
-### 📊 Estatísticas
-
-<div align="center">
-  <img height="160" src="https://github-stats-extended.vercel.app/api?username=MateusHenrique2025&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MateusHenrique2025&layout=compact&theme=tokyonight&hide_border=true&langs_count=7" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusHenrique2025&layout=compact&langs_count=8&theme=github_dark&hide_border=true&custom_title=Linguagens%20mais%20usadas" alt="Linguagens mais usadas" width="460">
+</p>
 
 ---
-
-### FORMAS DE CONTATO
-
-Estou sempre aberto a trocar ideias. Sinta-se à vontade para entrar em contato!
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/mateus-henrique-449a0a296/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:mateus.henrique020804@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://api.whatsapp.com/send?phone=5595984393908&text=Ol%C3%A1%20Mateus!%20Vi%20seu%20perfil%20no%20GitHub." target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
-  </a>
-  <a href="https://mateushenrique2025.github.io/portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfólio-111?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio">
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <i>"A simplicidade é o último grau de sofisticação." - Leonardo da Vinci</i>
-</div>
