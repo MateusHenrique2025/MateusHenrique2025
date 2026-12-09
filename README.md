@@ -8,7 +8,7 @@
   <a href="mailto:mateus.henrique020804@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="https://www.linkedin.com/in/mateus-henrique-449a0a296/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://api.whatsapp.com/send?phone=5595984393908&text=Ol%C3%A1%20Mateus!%20Vi%20seu%20perfil%20no%20GitHub."><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <a href="https://mateushenrique2025.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfólio-111111?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
+  <a href="https://mateushenrique2025.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfólio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
 </p>
 
 ## 👨‍💻 Sobre mim
@@ -41,7 +41,7 @@
 ## 📊 Linguagens
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusHenrique2025&layout=compact&langs_count=8&theme=github_dark&hide_border=true&custom_title=Linguagens%20mais%20usadas" alt="Linguagens mais usadas" width="460">
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,react,html,css" alt="Python, Java, C, JavaScript, TypeScript, React, HTML e CSS">
 </p>
 
 ---
